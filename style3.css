@@ -1,28 +1,44 @@
+/* =========================
+   AMAZON CLONE - MAIN CSS
+   ========================= */
+
 * {
     margin: 0;
-    font-family: Arial;
-    border: border-box;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+/* NAVBAR */
 .navbar {
-    height: 60px;
+    min-height: 60px;
     background-color: #0f1111;
     color: white;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+    gap: 8px;
+    padding: 4px 8px;
 }
 
 .nav-logo {
     height: 50px;
     width: 100px;
+    flex: 0 0 100px;
 }
 
 .logo {
     background-image: url("https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White.png");
-    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
     height: 50px;
-    width: 100px;
+    width: 100%;
 }
 
 .border {
@@ -33,7 +49,6 @@
     border: 2px solid white;
 }
 
-/** box2 **/
 .add-first {
     color: #cccccc;
     font-size: 0.85rem;
@@ -50,30 +65,33 @@
     align-items: center;
 }
 
-/** box3 **/
 .nav-search {
     display: flex;
     align-items: center;
     background-color: white;
     height: 40px;
-    width: 620px;
+    width: min(620px, 45vw);
+    min-width: 180px;
     border-radius: 4px;
+    overflow: hidden;
 }
 
 .search-select {
-   background-color: #f3f3f3;
-   width: 60px;
-   height: 100%;
-   text-align: center;
-   border-top-left-radius: 4px;
-   border-bottom-left-radius: 4px;
-   border: none;
+    background-color: #f3f3f3;
+    width: 60px;
+    height: 100%;
+    text-align: center;
+    border: none;
+    flex: 0 0 60px;
 }
 
 .search-input {
     width: 100%;
+    min-width: 0;
     font-size: 1rem;
     border: none;
+    outline: none;
+    padding: 0 6px;
 }
 
 .search-icon {
@@ -83,15 +101,13 @@
     align-items: center;
     justify-content: center;
     background-color: #f08c08;
-    border-top-right-radius: 4px;
-    border-bottom-right-radius: 4px;
+    flex: 0 0 45px;
 }
 
 .nav-search:hover {
-    border: 2px solid orange;
+    outline: 2px solid orange;
 }
 
-/** box4 **/
 span {
     font-size: 0.7rem;
 }
@@ -101,34 +117,37 @@ span {
     font-weight: bold;
 }
 
-/** box5 **/
-.nav-cart i {
-    font-size: 30px;
-}
-
 .nav-cart {
     font-size: 0.85rem;
     font-weight: bold;
+    white-space: nowrap;
 }
 
-/** panel **/
+.nav-cart i {
+    font-size: 30px;
+    vertical-align: middle;
+}
+
+/* SECOND NAVIGATION PANEL */
 .panel {
-    height: 40px;
+    min-height: 40px;
     background-color: #222f3d;
     color: white;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-}
-
-.panel-ops p {
-    display: inline;
-    margin-left: 10px;
+    gap: 10px;
+    padding: 5px 10px;
 }
 
 .panel-ops {
     width: 70%;
     font-size: 0.85rem;
+}
+
+.panel-ops p {
+    display: inline-block;
+    margin-left: 10px;
 }
 
 .panel-deals {
@@ -137,11 +156,12 @@ span {
     text-align: right;
 }
 
-/** hero section **/
+/* HERO */
 .hero-section {
     background-image: url("https://images-na.ssl-images-amazon.com/images/G/15/CA-hq/2022/img/Certified_Refurbished/CA_en-AR-hero-1.gif");
     background-size: cover;
-    height: 400px;
+    background-position: center;
+    min-height: 400px;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -150,25 +170,28 @@ span {
 .hero-msg {
     background-color: white;
     color: black;
-    height: 40px;
+    min-height: 40px;
     display: flex;
     align-items: center;
     justify-content: center;
+    text-align: center;
     font-size: 0.85rem;
     width: 80%;
-    margin-bottom: 15px;
+    margin: 0 0 15px;
+    padding: 8px;
 }
 
 .hero-msg a {
     color: #007185;
 }
 
-/** Shop Section **/
+/* PRODUCT CARDS */
 .shop-section {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: #e2e7e6;
+    padding: 8px 0;
 }
 
 .box {
@@ -176,21 +199,22 @@ span {
     height: 370px;
     width: 23%;
     background-color: white;
-    padding: 20px 0px 15px;
+    padding: 20px 0 15px;
     margin: 5px;
+    min-width: 0;
 }
 
 .box-img {
     height: 250px;
-   
+    width: 100%;
     background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     margin-top: 7px;
 }
 
 .box-content {
     margin: 10px;
-    background-size: cover;
-    justify-content: center;
 }
 
 .box-content p {
@@ -201,10 +225,11 @@ h2 {
     text-align: center;
 }
 
+/* FOOTER */
 .foot-panel1 {
     background-color: #37475a;
     color: white;
-    height: 50px;
+    min-height: 50px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -216,6 +241,7 @@ h2 {
     color: white;
     display: flex;
     justify-content: space-evenly;
+    gap: 20px;
     padding: 40px 20px;
 }
 
@@ -240,7 +266,7 @@ h2 {
 .foot-panel3 {
     background-color: #232f3e;
     border-top: 1px solid #555;
-    height: 100px;
+    min-height: 100px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -250,6 +276,7 @@ h2 {
     background-image: url("https://www.pngall.com/wp-content/uploads/15/Amazon-Logo-White.png");
     background-size: contain;
     background-repeat: no-repeat;
+    background-position: center;
     height: 50px;
     width: 100px;
 }
@@ -264,57 +291,256 @@ h2 {
     font-size: 14px;
     margin-left: 20px;
 }
+
 .foot-panel4 {
     background-color: #131a22;
     color: white;
-    height: 100px;
+    min-height: 100px;
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
+    padding: 15px;
     font-size: 17px;
 }
 
-/* MOBILE RESPONSIVE DESIGN */
-
+/* =========================
+   TABLET AND MOBILE
+   ========================= */
 @media screen and (max-width: 768px) {
+    .navbar {
+        display: grid;
+        grid-template-columns: minmax(75px, 1fr) minmax(75px, 1fr) minmax(95px, 1.2fr) auto;
+        align-items: center;
+        gap: 6px;
+        padding: 6px;
+        min-height: 0;
+    }
 
-    html, body {
+    .nav-logo {
         width: 100%;
-        max-width: 100%;
-        overflow-x: hidden;
+        max-width: 95px;
+        height: 42px;
+        flex: initial;
+    }
+
+    .logo {
+        height: 42px;
+    }
+
+    .nav-address {
+        min-width: 0;
+        font-size: 12px;
+    }
+
+    .add-first {
+        margin-left: 12px;
+        font-size: 11px;
+    }
+
+    .add-second {
+        font-size: 13px;
+    }
+
+    .nav-search {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        min-width: 0;
+        height: 42px;
+    }
+
+    .nav-signin {
+        font-size: 11px;
+        min-width: 0;
+    }
+
+    .nav-signin .nav-second {
+        font-size: 11px;
+    }
+
+    .nav-return {
+        display: none;
+    }
+
+    .nav-cart {
+        font-size: 11px;
+    }
+
+    .nav-cart i {
+        font-size: 25px;
+    }
+
+    .panel {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 9px 10px;
+        text-align: center;
+    }
+
+    .panel-all {
+        text-align: left;
+        font-size: 15px;
+    }
+
+    .panel-ops {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 12px;
+        font-size: 13px;
+    }
+
+    .panel-ops p {
+        display: inline-block;
+        margin: 0;
+    }
+
+    .panel-deals {
+        width: 100%;
+        text-align: center;
+        font-size: 13px;
+        line-height: 1.35;
     }
 
     .hero-section {
         width: 100%;
-        height: 180px;
-        background-size: 100% 100%;
+        min-height: 0;
+        height: clamp(150px, 34vw, 230px);
+        background-size: cover;
         background-position: center;
-        overflow: hidden;
+    }
+
+    .hero-msg {
+        width: calc(100% - 20px);
+        min-height: 0;
+        margin-bottom: 8px;
+        padding: 7px;
+        font-size: 12px;
+        line-height: 1.35;
     }
 
     .shop-section {
-        width: 100%;
+        display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
+        width: 100%;
         padding: 8px;
     }
 
     .box {
         width: 100%;
-        min-width: 0;
+        height: auto;
+        min-height: 270px;
         margin: 0;
-        padding: 8px;
+        padding: 10px 6px;
+    }
+
+    .box-content {
+        margin: 4px;
+    }
+
+    .box h2 {
+        font-size: clamp(14px, 2.5vw, 18px);
+        line-height: 1.25;
+        overflow-wrap: anywhere;
     }
 
     .box-img {
         width: 100%;
+        height: clamp(130px, 28vw, 190px);
+        background-size: cover;
         background-position: center;
     }
 
+    .box-content p {
+        font-size: 15px;
+    }
+
+    .foot-panel2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 16px;
+        padding: 28px 18px;
+    }
+
+    .foot-panel2 ul {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .foot-panel2 p {
+        font-size: 15px;
+    }
+
+    .foot-panel2 a {
+        font-size: 13px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .foot-panel3 {
+        min-height: 80px;
+    }
+
+    .foot-panel4 {
+        min-height: 75px;
+        font-size: 13px;
+    }
+}
+
+/* SMALL PHONES */
+@media screen and (max-width: 380px) {
+    .navbar {
+        grid-template-columns: minmax(65px, 0.9fr) minmax(65px, 0.9fr) minmax(88px, 1.1fr) auto;
+        gap: 4px;
+        padding: 5px;
+    }
+
+    .nav-signin,
+    .nav-signin .nav-second {
+        font-size: 10px;
+    }
+
+    .nav-cart {
+        font-size: 10px;
+    }
+
+    .nav-cart i {
+        font-size: 22px;
+    }
+
     .panel-ops {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
+        font-size: 12px;
+        gap: 7px 9px;
+    }
+
+    .panel-deals {
+        font-size: 12px;
+    }
+
+    .shop-section {
+        gap: 6px;
+        padding: 6px;
+    }
+
+    .box {
+        min-height: 245px;
+        padding: 8px 5px;
+    }
+
+    .box-img {
+        height: 145px;
+    }
+
+    .box h2 {
+        font-size: 13px;
+    }
+
+    .box-content p {
+        font-size: 14px;
     }
 }
