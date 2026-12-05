@@ -408,11 +408,12 @@ h2 {
 
     .hero-section {
         width: 100%;
-        min-height: 0;
-        height: clamp(150px, 34vw, 230px);
-        background-size: cover;
+        height: clamp(150px, 40vw, 210px);
+        background-size: 100% 100%;
         background-position: center;
-    }
+        background-repeat: no-repeat;
+        overflow: hidden;
+   }    
 
     .hero-msg {
         width: calc(100% - 20px);
