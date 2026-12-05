@@ -408,10 +408,11 @@ h2 {
 
     .hero-section {
         width: 100%;
-        height: clamp(150px, 40vw, 210px);
-        background-size: 100% 100%;
+        height: 190px;
+        background-size: contain;
         background-position: center;
         background-repeat: no-repeat;
+        background-color: #e2e4ef;
         overflow: hidden;
    }    
 
