@@ -5,7 +5,7 @@
 }
 
 .navbar {
-    height: 80px;
+    height: 90px;
     background-color: #0f1111;
     color: white;
     display: flex;
@@ -113,7 +113,7 @@ span {
 
 /** panel **/
 .panel {
-    height: 60px;
+    height: 70px;
     background-color: #222f3d;
     color: white;
     display: flex;
