@@ -16,7 +16,7 @@ A front-end Amazon homepage clone built using HTML and CSS.
 - CSS3
 
 ## 🌐 Live Website
-Add your GitHub Pages link here.
+https://bibekdas2006.github.io/Amazon-Clone/
 
 ## 👨‍💻 Author
 **Bibek Das**
